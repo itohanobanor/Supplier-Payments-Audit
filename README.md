@@ -2,7 +2,7 @@
 
 An internal audit of 9,947 supplier payments worth €13.2 million, made by a simulated car rental company between January and November 2026. I tested every payment using SQL and Python instead of checking a sample.
 
-**[Read the full report](Supplier_Payments_Audit_Report.pdf)**
+**[Read the full report](Supplier%20Payments%20Audit%20Report.pdf)**
 
 ## What I found
 
@@ -23,7 +23,7 @@ ChatGPT and I each reviewed the same 50 payment descriptions. We agreed on 49. I
 
 | File | What it is |
 |---|---|
-| `Supplier_Payments_Audit_Report.pdf` | Findings and recommendations |
+| `Supplier Payments Audit Report.pdf` | Findings and recommendations |
 | `supplier_payments_audit.ipynb` | The tests, code and results |
 | `risk_control_matrix.xlsx` | The risks, controls and tests |
 | `audit_exceptions.xlsx` | Every item the tests flagged |
