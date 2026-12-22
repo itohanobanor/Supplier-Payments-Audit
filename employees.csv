@@ -1,0 +1,19 @@
+employee_id,employee_name,role,approval_limit_eur,bank_account
+E101,Anna Vogt,Accounts Payable Clerk,0,TEST1588139986987973
+E102,Ben Hartley,Accounts Payable Clerk,0,TEST0911417075364556
+E103,Clara Osei,Accounts Payable Clerk,0,TEST8151884472940557
+E104,David Lang,Accounts Payable Clerk,0,TEST6169871689768469
+E105,Elif Kaya,Accounts Payable Clerk,0,TEST7880932081967273
+E106,Felix Brandt,Accounts Payable Clerk,0,TEST1778486488766344
+E107,Grace Mensah,Accounts Payable Clerk,0,TEST0029787534778768
+E108,Hanna Weiss,Accounts Payable Clerk,0,TEST0457178472671475
+E109,Ivan Petrov,Accounts Payable Clerk,0,TEST1362701079819331
+E110,Julia Kern,Team Manager,5000,TEST9084520599728379
+E111,Karim Haddad,Team Manager,5000,TEST2984162294866283
+E112,Lena Fuchs,Team Manager,5000,TEST6016105500875475
+E113,Marco Rossi,Team Manager,5000,TEST1779922983695793
+E114,Nina Schulz,Team Manager,5000,TEST1860320807370283
+E115,Omar Aziz,Team Manager,5000,TEST8222646861642524
+E116,Paula Stein,Finance Director,50000,TEST7764725877188413
+E117,Robert Klein,Finance Director,50000,TEST3017568205258983
+E118,Sofia Marin,Finance Director,50000,TEST1948939494821416

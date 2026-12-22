@@ -1,0 +1,51 @@
+payment_id,amount_eur,description,ai_flag,ai_reason,my_decision,my_reason,final_decision,final_note
+P09077,1439.37,Services rendered,Yes,"Generic description gives no detail of the service, supplier or business purpose.",Yes,Does not say what services were provided.,Yes,Ask for the invoice and details of the service.
+P08735,399.27,"Lift maintenance, Munich branch",No,Lift maintenance at a branch is a plausible facilities expense.,No,,No,No further action.
+P06248,336.19,"Facilitation fee, permit office",Yes,A facilitation fee paid in connection with a permit creates bribery and improper-influence risk.,Yes,Need to find out what this fee was for.,Yes,"Ask who was paid, why, and for an official receipt."
+P04207,1116.04,"Weekly wash contract, Cologne branch",No,A weekly vehicle-washing contract is a normal fleet operating expense.,No,,No,No further action.
+P06745,1372.03,"Brake pads and discs, Stuttgart branch",No,Brake parts for a named branch are consistent with vehicle maintenance.,No,,No,No further action.
+P08739,1440.24,"Process review workshop, day 1 and 2",Yes,"The workshop description is broad and does not identify the provider, scope or deliverables.",Yes,Need to confirm the workshop was for a business purpose.,Yes,"Ask for the agenda, attendee list and invoice."
+P09147,2974.63,Consulting,Yes,Consulting is too vague to establish what service was purchased or why.,Yes,Need to confirm what the consulting covered and that it was for the business.,Yes,Ask for the contract and what was delivered.
+P03824,463.55,"Fuel card settlement, Hamburg branch",No,Fuel card settlement for a named branch is a normal fleet expense.,No,,No,No further action.
+P07937,206.39,"Replacement battery, Hamburg branch",No,A replacement battery for a named branch is consistent with vehicle maintenance.,No,,No,No further action.
+P04141,334.65,"As discussed with manager, no invoice available",Yes,The description explicitly says there is no invoice and provides no detail of the purchase.,Yes,"No invoice, and it does not say what was bought.",Yes,Ask the supplier for an invoice and the manager for an explanation.
+P05082,898.76,"Heating repair, Hamburg branch",No,Heating repair at a branch is a plausible premises maintenance expense.,No,,No,No further action.
+P02149,737.73,"Heating repair, Stuttgart branch",No,Heating repair at a branch is a plausible premises maintenance expense.,No,,No,No further action.
+P02510,877.8,"Windscreen replacement, Cologne branch",No,Windscreen replacement at a branch is a normal vehicle repair expense.,No,,No,No further action.
+P05192,355.87,"Lift maintenance, Cologne branch",No,Lift maintenance at a branch is a plausible facilities expense.,No,,No,No further action.
+P02762,913.76,"Cash register repair, front desk",No,Repair of the front-desk cash register is a plausible business expense.,No,,No,No further action.
+P04458,94.48,"Process review workshop, day 1 and 2",Yes,"The workshop description is broad and does not identify the provider, scope or deliverables.",Yes,Need to confirm the workshop was for a business purpose.,Yes,"Ask for the agenda, attendee list and invoice."
+P03137,450.21,"Tax advice, quarterly VAT return",No,Quarterly VAT advice is a plausible tax compliance expense.,No,,No,No further action.
+P06549,1048.68,"Winter tyres, set of 4, Stuttgart branch",No,A set of winter tyres for a named branch is consistent with fleet maintenance.,No,,No,No further action.
+P07033,1029.39,"Leaflet printing, summer offer",No,Leaflet printing for a summer offer is a plausible marketing expense.,No,,No,No further action.
+P08723,2824.04,Misc,Yes,Miscellaneous gives no usable explanation of the purchase or business purpose.,Yes,Too vague. Need to know what was bought to confirm it was for the business.,Yes,Ask for the invoice and what was bought.
+P04160,970.61,"Family car seats, 10 units, rental stock",No,Child car seats identified as rental stock are a plausible rental-fleet purchase.,No,,No,No further action.
+P08898,2709.01,Monthly software licences,No,Monthly software licences are a normal business operating expense.,No,,No,No further action.
+P02331,4173.95,Payroll system advice,No,Advice on the payroll system is a plausible business support expense.,No,,No,No further action.
+P09580,894.89,"Leaflet printing, summer offer",No,Leaflet printing for a summer offer is a plausible marketing expense.,No,,No,No further action.
+P07329,809.08,"Interior cleaning, returned vehicles, Stuttgart branch",No,Cleaning returned rental vehicles is a normal fleet preparation expense.,No,,No,No further action.
+P03624,1723.82,"Children's school fees, autumn term",Yes,Children's school fees appear personal and have no evident car-rental business purpose.,Yes,"Personal expense, not a business cost.",Yes,Ask who requested it and whether it should be repaid.
+P00880,6275.47,"Gearbox inspection, Hamburg branch",No,A gearbox inspection for a named branch is a normal vehicle maintenance expense.,No,,No,No further action.
+P00979,2034.08,"Cash advance, receipt to follow",Yes,A cash advance with the receipt still to follow lacks supporting evidence at the time of payment.,Yes,Does not say what the cash was for.,Yes,Ask who received the cash and for the receipt.
+P07989,772.46,"Fuel card settlement, Frankfurt branch",No,Fuel card settlement for a named branch is a normal fleet expense.,No,,No,No further action.
+P01211,243.77,"Gift wrap and ribbons, branch display",No,Gift wrap and ribbons for a branch display are plausible promotional or display costs.,Yes,The description does not name the branch. Need to confirm it was for business use.,Yes,"Full record shows Berlin branch, but the supplier is a building services company, which does not fit the purchase. Check the invoice."
+P07658,851.16,"Office waste collection, Berlin branch",No,Office waste collection at a named branch is a normal premises service.,No,,No,No further action.
+P04461,1259.0,"Windscreen wipers, bulk order, Munich branch",No,Bulk windscreen wipers for a named branch are consistent with fleet maintenance stock.,No,,No,No further action.
+P05398,1077.68,"Heating repair, Stuttgart branch",No,Heating repair at a branch is a plausible premises maintenance expense.,No,,No,No further action.
+P04084,2514.86,"Tax advice, quarterly VAT return",No,Quarterly VAT advice is a plausible tax compliance expense.,No,,No,No further action.
+P01444,741.2,"Interior cleaning, returned vehicles, Cologne branch",No,Cleaning returned rental vehicles is a normal fleet preparation expense.,No,,No,No further action.
+P06847,217.66,"Online advertising, monthly fee",No,A monthly online advertising fee is a plausible marketing expense.,No,,No,No further action.
+P08457,673.29,"Windscreen replacement, Munich branch",No,Windscreen replacement at a branch is a normal vehicle repair expense.,No,,No,No further action.
+P06204,2611.17,"Windscreen wipers, bulk order, Hamburg branch",No,Bulk windscreen wipers for a named branch are consistent with fleet maintenance stock.,No,,No,No further action.
+P01946,460.34,"Bumper repair after return damage, Frankfurt branch",No,Repairing return damage to a vehicle is a normal rental-fleet expense.,No,,No,No further action.
+P03912,462.92,"Booking terminal support, Hamburg branch",No,Booking terminal support is a plausible operational IT expense.,No,,No,No further action.
+P01484,1747.96,"Upholstery deep clean, Munich branch",No,Deep cleaning vehicle upholstery is a normal fleet maintenance expense.,No,,No,No further action.
+P02362,2995.1,"Windscreen replacement, Hamburg branch",No,Windscreen replacement at a branch is a normal vehicle repair expense.,No,,No,No further action.
+P08002,1652.9,Gift vouchers for council officer,Yes,Vouchers for a council officer create a risk of an improper gift or inducement to a public official.,Yes,Bribery risk.,Yes,Report to compliance. Find out who received them and why.
+P00699,217.02,"Bumper repair after return damage, Munich branch",No,Repairing return damage to a vehicle is a normal rental-fleet expense.,No,,No,No further action.
+P02483,1140.96,"Branch signage, Munich branch",No,Branch signage is a plausible premises and marketing expense.,No,,No,No further action.
+P00685,793.2,"Staff safety training, council certified",No,Council-certified staff safety training is a plausible staff development and compliance expense.,No,,No,No further action.
+P05124,1318.73,"Birthday party catering, private residence",Yes,Catering at a private residence appears personal and has no stated business purpose.,Yes,"Personal expense, not a business cost.",Yes,Ask who requested it and whether it should be repaid.
+P02231,1471.19,"Private flight, family holiday Mallorca",Yes,A private flight for a family holiday is clearly personal spending.,Yes,"Personal expense, not a business cost.",Yes,Ask who requested it and whether it should be repaid.
+P01943,1759.45,"Office waste collection, Munich branch",No,Office waste collection at a named branch is a normal premises service.,No,,No,No further action.
+P04768,775.22,"Electric charging costs, Hamburg branch",No,Electric vehicle charging costs at a named branch are a plausible fleet operating expense.,No,,No,No further action.
